@@ -1,0 +1,160 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "ingested_datetime",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_from",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_to",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "Title",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_1",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_2",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_3",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_4",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_5",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_6",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_7",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_9",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_10",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_11",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "LPACode",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "LocalAuthorityCode",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "PINSType",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Source",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Longitude",
+      "type": "double",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "ONSRegionCode",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "ONSRegionName",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "id",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Created",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Modified",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Author",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Editor",
+      "type": "string",
+      "nullable": true
+    }
+  ]
+}

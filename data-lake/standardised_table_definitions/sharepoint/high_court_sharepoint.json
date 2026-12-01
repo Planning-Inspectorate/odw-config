@@ -1,0 +1,448 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "ingested_datetime",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_from",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_to",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "Title",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_1",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_3",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_4",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_5",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_6",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_7",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_8",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_9",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_10",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_11",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_12",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_13",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_14",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_15",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_16",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_17",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_18",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_19",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_20",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_22",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_23",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_24",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_25",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_33",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_35",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_36",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_37",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_38",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_39",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_40",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_41",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_42",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_43",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_44",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_46",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_47",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_48",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_49",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_50",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_51",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_52",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_53",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_54",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_55",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_56",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "field_57",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "AppFullRef",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Remarks",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "DateofPAPLetter",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "DatePAPLetterReceived",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "PAPtoIM_x002f_PfL",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "CounselsAdvice_x002d_PAP",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "PAPReplyistoSubmit_x003f_",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "DatePAPReplyIssued",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "PCO_x0028_Aarhus_x0029__x002d_Co",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "CoASubstantiveHearingDate",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "CoASubstantiveOutcome",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "CoA_x002d_Area_x0028_s_x0029_Cla",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SCApplicantName",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "PCO_x0028_Aarhus_x0029__x002d_SC",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SCPermissionOrderDate",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SCSubstantiveHearingDate",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SCSubstantiveOutcome",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SC_x002d_Area_x0028_s_x0029_Clai",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SCTranscriptDate",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "id",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Created",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Modified",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Author",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Editor",
+      "type": "string",
+      "nullable": true
+    }
+  ]
+}

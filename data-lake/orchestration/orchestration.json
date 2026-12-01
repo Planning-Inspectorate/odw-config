@@ -2087,7 +2087,6 @@
       "Harmonised_Table_Name": "sb_appeal_group_c",
       "Harmonised_Incremental_Key": "AppealsGroupcID",
       "Entity_Primary_Key": "caseReference"
-    }
-      
+    }  
   ]
 }

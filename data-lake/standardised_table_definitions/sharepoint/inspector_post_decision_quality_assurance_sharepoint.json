@@ -1,0 +1,148 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "ingested_datetime",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_from",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_to",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "Title",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "DatedecisionQAd",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "Assessment",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "Conciseauthoritative_x003f_",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "SI_x003a_ReasoningCoverageofmain",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SI_x003a_Policy",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SI_x003a_Presentation_x002c_accu",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SI_x003a_ConditionsandS106",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SI_x003a_S174_x0028_enforcement_",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Topics_x002f_Themes",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "Pre_x002d_issueorPost_x002d_issu",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SI_x003a_RightsofWay",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "SI_x003a_CommonLand",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Suggestionsforimprovement",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "AddReasonsTopics",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Improvementrequiredtopics",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "id",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Created",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Modified",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Author",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Editor",
+      "type": "string",
+      "nullable": true
+    }
+  ]
+}
