@@ -1,0 +1,88 @@
+{
+  "fields": [
+    {
+      "metadata": {},
+      "name": "ingested_datetime",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_from",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "expected_to",
+      "type": "timestamp",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "Title",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "metadata": {},
+      "name": "CaseofficerName",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Team",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "TeamEmailaddress",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Team_x0020_Email_x0020_Address2",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "CaseOfficerEmail",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "id",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Created",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Modified",
+      "type": "timestamp",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Author",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "metadata": {},
+      "name": "Editor",
+      "type": "string",
+      "nullable": true
+    }
+  ]
+}

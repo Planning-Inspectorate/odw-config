@@ -2087,6 +2087,66 @@
       "Harmonised_Table_Name": "sb_appeal_group_c",
       "Harmonised_Incremental_Key": "AppealsGroupcID",
       "Entity_Primary_Key": "caseReference"
+    },
+    {
+      "Source_ID": 166,
+      "Source_Folder": "planning_body_list_sharepoint",
+      "Source_Frequency_Folder": "",
+      "Source_Filename_Format": "planning_body_list_sharepoint.json",
+      "Source_Filename_Start": "planning_body_list_sharepoint",
+      "Expected_Within_Weekdays": 1,
+      "Standardised_Path": "sharepoint",
+      "Standardised_Table_Name": "planning_body_list_sharepoint",
+      "Standardised_Table_Definition": "standardised_table_definitions/sharepoint/planning_body_list_sharepoint.json",
+      "Entity_Primary_Key": "id"
+    },
+    {
+      "Source_ID": 167,
+      "Source_Folder": "case_officer_teams_sharepoint",
+      "Source_Frequency_Folder": "",
+      "Source_Filename_Format": "case_officer_teams_sharepoint.json",
+      "Source_Filename_Start": "case_officer_teams_sharepoint",
+      "Expected_Within_Weekdays": 1,
+      "Standardised_Path": "sharepoint",
+      "Standardised_Table_Name": "case_officer_teams_sharepoint",
+      "Standardised_Table_Definition": "standardised_table_definitions/sharepoint/case_officer_teams_sharepoint.json",
+      "Entity_Primary_Key": "id"
+    },
+    {
+      "Source_ID": 168,
+      "Source_Folder": "inspector_id_map_sharepoint",
+      "Source_Frequency_Folder": "",
+      "Source_Filename_Format": "inspector_id_map_sharepoint.json",
+      "Source_Filename_Start": "inspector_id_map_sharepoint",
+      "Expected_Within_Weekdays": 1,
+      "Standardised_Path": "sharepoint",
+      "Standardised_Table_Name": "inspector_id_map_sharepoint",
+      "Standardised_Table_Definition": "standardised_table_definitions/sharepoint/inspector_id_map_sharepoint.json",
+      "Entity_Primary_Key": "id"
+    },
+    {
+      "Source_ID": 169,
+      "Source_Folder": "inspector_post_decision_quality_assurance_sharepoint",
+      "Source_Frequency_Folder": "",
+      "Source_Filename_Format": "inspector_post_decision_quality_assurance_sharepoint.json",
+      "Source_Filename_Start": "inspector_post_decision_quality_assurance_sharepoint",
+      "Expected_Within_Weekdays": 1,
+      "Standardised_Path": "sharepoint",
+      "Standardised_Table_Name": "inspector_post_decision_quality_assurance_sharepoint",
+      "Standardised_Table_Definition": "standardised_table_definitions/sharepoint/inspector_post_decision_quality_assurance_sharepoint.json",
+      "Entity_Primary_Key": "id"
+    },
+    {
+      "Source_ID": 170,
+      "Source_Folder": "high_court_sharepoint",
+      "Source_Frequency_Folder": "",
+      "Source_Filename_Format": "high_court_sharepoint.json",
+      "Source_Filename_Start": "high_court_sharepoint",
+      "Expected_Within_Weekdays": 1,
+      "Standardised_Path": "sharepoint",
+      "Standardised_Table_Name": "high_court_sharepoint",
+      "Standardised_Table_Definition": "standardised_table_definitions/sharepoint/high_court_sharepoint.json",
+      "Entity_Primary_Key": "id"
     }
       
   ]
