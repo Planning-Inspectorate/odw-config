@@ -2097,7 +2097,7 @@
       "Expected_Within_Weekdays": 1,
       "Standardised_Path": "local_plans",
       "Standardised_Table_Name": "sb_plans_case",
-      "Harmonised_Table_Name": null,
+      "Harmonised_Table_Name": "sb_plans_case",
       "Harmonised_Incremental_Key": "plansCaseId",
       "Entity_Primary_Key": "id"
       },
@@ -2110,7 +2110,7 @@
       "Expected_Within_Weekdays": 1,
       "Standardised_Path": "local_plans",
       "Standardised_Table_Name": "sb_plans_event",
-      "Harmonised_Table_Name": null,
+      "Harmonised_Table_Name": "sb_plans_event",
       "Harmonised_Incremental_Key": "plansEventId",
       "Entity_Primary_Key": "id"
       }
