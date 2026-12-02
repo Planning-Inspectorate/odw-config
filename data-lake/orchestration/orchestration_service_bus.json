@@ -262,7 +262,25 @@
       "processing_enabled": true,
       "has_horizon_dependency": true
     },
-    {
+        {
+      "entity_name": "applications-crowndev-application",
+      "raw_entity_path": "ServiceBus/applications-crowndev-application/",
+      "standardised_table": "sb_applications_crowndev_application",
+      "sb_harmonised_table": "sb_applications_crowndev_application",
+      "harmonised_table": "sb_applications_crowndev_application",
+      "primary_key": "id",
+      "harmonised_incremental_key": "crowndev_application_id",
+      "watermark_column": "message_enqueued_time_utc",
+      "run_raw_to_std": true,
+      "run_std_to_hrm": true,
+      "custom_harmonised_notebooks": [
+            "py_sb_harmonised_applications_casework_fact",
+            "py_sb_harmonised_applications_address_dim",
+            "py_sb_harmonised_applications_contact",
+            "py_sb_harmonised_applications_crowndev_application"],
+      "processing_enabled": false,
+      "has_horizon_dependency": false
+    },{
       "entity_name": "applications-notify-email",
       "raw_entity_path": "ServiceBus/applications-notify-email/",
       "standardised_table": "sb_applications_notify_email",
@@ -282,7 +300,7 @@
       "raw_entity_path": "ServiceBus/applications-representation/",
       "standardised_table": "sb_applications_representation",
       "sb_harmonised_table": "sb_applications_representation",
-      "harmonised_table": "sb_applications_representation",
+      "harmonised_table": "applications_representation",
       "primary_key": "id",
       "harmonised_incremental_key": "representation_id",
       "watermark_column": "message_enqueued_time_utc",
@@ -293,25 +311,6 @@
       "py_sb_harmonised_applications_representation_document"
     ],
       "processing_enabled": true,
-      "has_horizon_dependency": false
-    },
-    {
-      "entity_name": "applications-crowndev-application",
-      "raw_entity_path": "ServiceBus/applications-crowndev-application/",
-      "standardised_table": "sb_applications_crowndev_application",
-      "sb_harmonised_table": "sb_applications_crowndev_application",
-      "harmonised_table": "sb_applications_crowndev_application",
-      "primary_key": "id",
-      "harmonised_incremental_key": "crowndev_application_id",
-      "watermark_column": "message_enqueued_time_utc",
-      "run_raw_to_std": true,
-      "run_std_to_hrm": true,
-      "custom_harmonised_notebooks": [
-            "py_sb_harmonised_applications_casework_fact",
-            "py_sb_harmonised_applications_address_dim",
-            "py_sb_harmonised_applications_contact",
-            "py_sb_harmonised_applications_crowndev_application"],
-      "processing_enabled": false,
       "has_horizon_dependency": false
     },
     {
