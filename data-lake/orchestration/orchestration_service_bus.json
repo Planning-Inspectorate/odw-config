@@ -328,6 +328,36 @@
       "processing_enabled": true,
       "has_horizon_dependency": false
 
+    },
+    {
+      "entity_name": "plans-case",
+      "raw_entity_path": "ServiceBus/plans-case/",
+      "standardised_table": "sb_plans_case",
+      "sb_harmonised_table": null,
+      "harmonised_table": null,
+      "primary_key": "id",
+      "harmonised_incremental_key": "plansCaseId",
+      "watermark_column": "message_enqueued_time_utc",
+      "run_raw_to_std": true,
+      "run_std_to_hrm": false,
+      "custom_harmonised_notebooks": [],
+      "processing_enabled": true,
+      "has_horizon_dependency": false
+    },
+    {
+      "entity_name": "plans-event",
+      "raw_entity_path": "ServiceBus/plans-event/",
+      "standardised_table": "sb_plans_event",
+      "sb_harmonised_table": null,
+      "harmonised_table": null,
+      "primary_key": "id",
+      "harmonised_incremental_key": "plansEventId",
+      "watermark_column": "message_enqueued_time_utc",
+      "run_raw_to_std": true,
+      "run_std_to_hrm": false,
+      "custom_harmonised_notebooks": [],
+      "processing_enabled": true,
+      "has_horizon_dependency": false
     }
   ]
 }
