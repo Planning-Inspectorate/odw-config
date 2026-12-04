@@ -2089,30 +2089,32 @@
       "Entity_Primary_Key": "caseReference"
     },
     {
-      "Source_ID": 166,
-      "Source_Folder": "ServiceBus",
-      "Source_Frequency_Folder": "plans-case",
-      "Source_Filename_Format": "plans-case",
-      "Source_Filename_Start": "plans-case",
-      "Expected_Within_Weekdays": 1,
-      "Standardised_Path": "local_plans",
-      "Standardised_Table_Name": "sb_plans_case",
-      "Harmonised_Table_Name": "sb_plans_case",
-      "Harmonised_Incremental_Key": "plansCaseId",
-      "Entity_Primary_Key": "id"
+        "Source_ID": 166,
+        "Source_Folder": "ServiceBus",
+        "Source_Frequency_Folder": "plans-case",
+        "Source_Filename_Format": "plans-case",
+        "Source_Filename_Start": "plans-case",
+        "Expected_Within_Weekdays": 1,
+        "Standardised_Path": "local_plans",
+        "Standardised_Table_Name": "sb_plans_case",
+        "Harmonised_Table_Name": "sb_plans_case",
+        "Harmonised_Incremental_Key": "plansCaseId",
+        "Entity_Primary_Key": "id",
+        "odw_curated_table_creation_enabled": false
       },
       {
-      "Source_ID": 167,
-      "Source_Folder": "ServiceBus",
-      "Source_Frequency_Folder": "plans-event",
-      "Source_Filename_Format": "plans-event",
-      "Source_Filename_Start": "plans-event",
-      "Expected_Within_Weekdays": 1,
-      "Standardised_Path": "local_plans",
-      "Standardised_Table_Name": "sb_plans_event",
-      "Harmonised_Table_Name": "sb_plans_event",
-      "Harmonised_Incremental_Key": "plansEventId",
-      "Entity_Primary_Key": "id"
+        "Source_ID": 167,
+        "Source_Folder": "ServiceBus",
+        "Source_Frequency_Folder": "plans-event",
+        "Source_Filename_Format": "plans-event",
+        "Source_Filename_Start": "plans-event",
+        "Expected_Within_Weekdays": 1,
+        "Standardised_Path": "local_plans",
+        "Standardised_Table_Name": "sb_plans_event",
+        "Harmonised_Table_Name": "sb_plans_event",
+        "Harmonised_Incremental_Key": "plansEventId",
+        "Entity_Primary_Key": "id",
+        "odw_curated_table_creation_enabled": false
       }
   ]
 }
