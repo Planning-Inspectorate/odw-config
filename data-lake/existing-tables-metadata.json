@@ -1401,52 +1401,17 @@
             },
             {
                 "database_name": "odw_harmonised_db",
-                "table_name": "plans_event",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/plans_event"
-            },
-            {
-                "database_name": "odw_harmonised_db",
-                "table_name": "plans_case_contact",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/case_contact"
-            },
-            {
-                "database_name": "odw_harmonised_db",
-                "table_name": "plans_case_inspector",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/case_inspector"
-            },
-            {
-                "database_name": "odw_harmonised_db",
-                "table_name": "plana_case_case_officer",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/case_case_officer"
-            },
-            {
-                "database_name": "odw_harmonised_db",
-                "table_name": "plans_contact",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/contact"
-            },
-            {
-                "database_name": "odw_harmonised_db",
-                "table_name": "plans_case_lpa",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/case_lpa"
-            },
-            {
-                "database_name": "odw_harmonised_db",
-                "table_name": "plans_case",
+                "table_name": "sb_plans_case",
                 "table_format": "delta",
                 "table_type": "EXTERNAL",
                 "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/plans_case"
+            },
+            {
+                "database_name": "odw_harmonised_db",
+                "table_name": "sb_plans_event",
+                "table_format": "delta",
+                "table_type": "EXTERNAL",
+                "table_location": "abfss://odw-harmonised@{DATA_LAKE_NAME}.dfs.core.windows.net/plans_event"
             }
         ]
     },
@@ -1850,55 +1815,6 @@
                 "table_format": "parquet",
                 "table_type": "EXTERNAL",
                 "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/crowndev_contact"
-            },
-            {
-                "database_name": "odw_curated_db",
-                "table_name": "plans_event",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/plans_event"
-            },
-            {
-                "database_name": "odw_curated_db",
-                "table_name": "plans_case_contact",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/case_contact"
-            },
-            {
-                "database_name": "odw_curated_db",
-                "table_name": "plans_case_inspector",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/case_inspector"
-            },
-            {
-                "database_name": "odw_curated_db",
-                "table_name": "plana_case_case_officer",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/case_case_officer"
-            },
-            {
-                "database_name": "odw_curated_db",
-                "table_name": "plans_contact",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/contact"
-            },
-            {
-                "database_name": "odw_curated_db",
-                "table_name": "plans_case_lpa",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/case_lpa"
-            },
-            {
-                "database_name": "odw_curated_db",
-                "table_name": "plans_case",
-                "table_format": "delta",
-                "table_type": "EXTERNAL",
-                "table_location": "abfss://odw-curated@{DATA_LAKE_NAME}.dfs.core.windows.net/plans_case"
             }
         ]
     },
