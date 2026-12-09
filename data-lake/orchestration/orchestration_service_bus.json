@@ -278,7 +278,7 @@
             "py_sb_harmonised_applications_address_dim",
             "py_sb_harmonised_applications_contact",
             "py_sb_harmonised_applications_crowndev_application"],
-      "processing_enabled": false,
+      "processing_enabled": true,
       "has_horizon_dependency": false
     },{
       "entity_name": "applications-notify-email",
