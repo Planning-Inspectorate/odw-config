@@ -2115,6 +2115,20 @@
         "Harmonised_Incremental_Key": "plansEventId",
         "Entity_Primary_Key": "id",
         "odw_curated_table_creation_enabled": false
+      },
+      {
+        "Source_ID": 168,
+        "Source_Folder": "ServiceBus",
+        "Source_Frequency_Folder": "applications-s62a-application",
+        "Source_Filename_Format": "applications-s62a-application.csv",
+        "Source_Filename_Start": "applications-s62a-application",
+        "Expected_Within_Weekdays": 1,
+        "Standardised_Path": "",
+        "Standardised_Table_Name": "sb_applications_s62a_application",
+        "Harmonised_Table_Name": "sb_applications_s62a_application",
+        "Harmonised_Incremental_Key": "s62aApplicationId",
+        "Entity_Primary_Key": "id",
+        "odw_curated_table_creation_enabled": false
       }
   ]
 }

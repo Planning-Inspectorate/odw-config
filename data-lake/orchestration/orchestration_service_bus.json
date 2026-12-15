@@ -358,6 +358,21 @@
       "custom_harmonised_notebooks": [],
       "processing_enabled": true,
       "has_horizon_dependency": false
+    },
+    {
+      "entity_name": "applications-s62a-application",
+      "raw_entity_path": "ServiceBus/applications-s62a-application/",
+      "standardised_table": "sb_applications_s62a_application",
+      "sb_harmonised_table": "sb_applications_s62a_application",
+      "harmonised_table": "applications_s62a_application",
+      "primary_key": "id",
+      "harmonised_incremental_key": "s62aApplicationId",
+      "watermark_column": "message_enqueued_time_utc",
+      "run_raw_to_std": true,
+      "run_std_to_hrm": true,
+      "custom_harmonised_notebooks": [],
+      "processing_enabled": true,
+      "has_horizon_dependency": false
     }
   ]
 }
