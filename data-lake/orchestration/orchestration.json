@@ -2029,7 +2029,7 @@
       "Standardised_Path": "",
       "Standardised_Table_Name": "sb_applications_application_update",
       "Harmonised_Table_Name": "sb_applications_application_update",
-      "Harmonised_Incremental_Key": "ApplicationUpdateID",
+      "Harmonised_Incremental_Key": "application_update_id",
       "Entity_Primary_Key": "id",
       "odw_curated_table_creation_enabled": false
       },
