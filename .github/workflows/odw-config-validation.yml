@@ -24,7 +24,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          python -m pip install pydantic==2.14.4 pytest
+          python -m pip install pydantic==2.12.5 pytest
 
       - name: Run validation tests
         run: |
