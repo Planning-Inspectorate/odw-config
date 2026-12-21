@@ -1,2 +1,3 @@
 git+https://github.com/Planning-Inspectorate/odw-synapse-workspace.git@main
 PyYAML
+pydantic==2.12.5

@@ -102,6 +102,12 @@ stages:
         "$validation_venv/bin/python" pipelines/scripts/validate_transformation_config.py
       displayName: 'Validate transformation config'
 
+    - script: |
+        set -euo pipefail
+        validation_venv='$(Agent.TempDirectory)/odw-config-validation-$(Build.BuildId)'
+        "$validation_venv/bin/python" -m pipelines.scripts.validate_orchestration_config
+      displayName: 'Validate orchestration config'
+
     - task: CopyFiles@2
       displayName: 'Copy files to staging directory'
       inputs:
